@@ -12,4 +12,4 @@ try:
     response = supabase.table("sensors").select("*").execute()
     print("✅ Connection successful! Sensors:", response.data)
 except Exception as e:
-    print("❌ Connection failed:", e)
+    print("❌ Connection failedd:", e)
