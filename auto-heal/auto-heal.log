@@ -1,0 +1,79 @@
+[2026-03-17T12:27:17.149Z] 🏥 Auto-Heal Monitor initialized
+[2026-03-17T12:27:17.160Z] 🚀 Starting continuous monitoring...
+[2026-03-17T12:27:17.161Z]    Check interval: 30s
+[2026-03-17T12:27:17.162Z]    Max retries: 3
+[2026-03-17T12:27:17.164Z] 
+📊 Health Check #1
+[2026-03-17T12:27:17.345Z]   ✅ Next.js Dashboard (port 3000): OK
+[2026-03-17T12:27:17.412Z]   ✅ n8n (port 5678): OK
+[2026-03-17T12:27:17.425Z]   ❌ Integration Server (port 3001): DOWN
+[2026-03-17T12:27:17.426Z] ⚠️ Integration Server not responding on port 3001. Attempting restart...
+[2026-03-17T12:27:17.633Z] ❌ Restart failed: Command failed: taskkill /F /IM node.exe 2>$null; Start-Sleep -Seconds 2; node server.js
+
+[2026-03-17T12:27:17.635Z]   ⚠️ Manual intervention required for Integration Server
+[2026-03-17T12:27:17.793Z] ⚠️ Supabase connection unhealthy. Retrying in 10s...
+[2026-03-17T12:27:27.807Z] ❌ Supabase connection failed after retry
+[2026-03-17T12:27:27.808Z] 
+📈 System Status: ⚠️ ISSUES DETECTED
+[2026-03-17T12:27:47.222Z] 
+📊 Health Check #2
+[2026-03-17T12:27:47.341Z]   ✅ Next.js Dashboard (port 3000): OK
+[2026-03-17T12:27:47.360Z]   ✅ n8n (port 5678): OK
+[2026-03-17T12:27:47.364Z]   ❌ Integration Server (port 3001): DOWN
+[2026-03-17T12:27:47.365Z] ⚠️ Integration Server not responding on port 3001. Attempting restart...
+[2026-03-17T12:27:47.535Z] ❌ Restart failed: Command failed: taskkill /F /IM node.exe 2>$null; Start-Sleep -Seconds 2; node server.js
+
+[2026-03-17T12:27:47.537Z]   ⚠️ Manual intervention required for Integration Server
+[2026-03-17T12:27:47.538Z] ⚠️ Supabase connection unhealthy. Retrying in 10s...
+[2026-03-17T12:27:57.552Z] ❌ Supabase connection failed after retry
+[2026-03-17T12:27:57.553Z] 
+📈 System Status: ⚠️ ISSUES DETECTED
+[2026-03-17T12:28:17.229Z] 
+📊 Health Check #3
+[2026-03-17T12:28:17.324Z]   ✅ Next.js Dashboard (port 3000): OK
+[2026-03-17T12:28:17.336Z]   ✅ n8n (port 5678): OK
+[2026-03-17T12:28:17.344Z]   ❌ Integration Server (port 3001): DOWN
+[2026-03-17T12:28:17.346Z] ⚠️ Integration Server not responding on port 3001. Attempting restart...
+[2026-03-17T12:28:17.496Z] ❌ Restart failed: Command failed: taskkill /F /IM node.exe 2>$null; Start-Sleep -Seconds 2; node server.js
+
+[2026-03-17T12:28:17.498Z]   ⚠️ Manual intervention required for Integration Server
+[2026-03-17T12:28:17.501Z] ⚠️ Supabase connection unhealthy. Retrying in 10s...
+[2026-03-17T12:28:27.509Z] ❌ Supabase connection failed after retry
+[2026-03-17T12:28:27.511Z] 
+📈 System Status: ⚠️ ISSUES DETECTED
+[2026-03-17T12:28:47.236Z] 
+📊 Health Check #4
+[2026-03-17T12:28:47.323Z]   ✅ Next.js Dashboard (port 3000): OK
+[2026-03-17T12:28:47.329Z]   ✅ n8n (port 5678): OK
+[2026-03-17T12:28:47.334Z]   ❌ Integration Server (port 3001): DOWN
+[2026-03-17T12:28:47.335Z] ⚠️ Integration Server not responding on port 3001. Attempting restart...
+[2026-03-17T12:28:47.458Z] ❌ Restart failed: Command failed: taskkill /F /IM node.exe 2>$null; Start-Sleep -Seconds 2; node server.js
+
+[2026-03-17T12:28:47.460Z]   ⚠️ Manual intervention required for Integration Server
+[2026-03-17T12:28:47.461Z] ⚠️ Supabase connection unhealthy. Retrying in 10s...
+[2026-03-17T12:28:57.476Z] ❌ Supabase connection failed after retry
+[2026-03-17T12:28:57.479Z] 
+📈 System Status: ⚠️ ISSUES DETECTED
+[2026-03-17T12:29:17.242Z] 
+📊 Health Check #5
+[2026-03-17T12:29:17.357Z]   ✅ Next.js Dashboard (port 3000): OK
+[2026-03-17T12:29:17.365Z]   ✅ n8n (port 5678): OK
+[2026-03-17T12:29:17.369Z]   ❌ Integration Server (port 3001): DOWN
+[2026-03-17T12:29:17.370Z] ⚠️ Integration Server not responding on port 3001. Attempting restart...
+[2026-03-17T12:29:17.508Z] ❌ Restart failed: Command failed: taskkill /F /IM node.exe 2>$null; Start-Sleep -Seconds 2; node server.js
+
+[2026-03-17T12:29:17.510Z]   ⚠️ Manual intervention required for Integration Server
+[2026-03-17T12:29:17.512Z] ⚠️ Supabase connection unhealthy. Retrying in 10s...
+[2026-03-17T12:29:27.523Z] ❌ Supabase connection failed after retry
+[2026-03-17T12:29:27.528Z] 
+📈 System Status: ⚠️ ISSUES DETECTED
+[2026-03-17T12:29:47.253Z] 
+📊 Health Check #6
+[2026-03-17T12:29:47.333Z]   ✅ Next.js Dashboard (port 3000): OK
+[2026-03-17T12:29:47.357Z]   ✅ n8n (port 5678): OK
+[2026-03-17T12:29:47.364Z]   ❌ Integration Server (port 3001): DOWN
+[2026-03-17T12:29:47.365Z] ⚠️ Integration Server not responding on port 3001. Attempting restart...
+[2026-03-17T12:29:47.507Z] ❌ Restart failed: Command failed: taskkill /F /IM node.exe 2>$null; Start-Sleep -Seconds 2; node server.js
+
+[2026-03-17T12:29:47.509Z]   ⚠️ Manual intervention required for Integration Server
+[2026-03-17T12:29:47.511Z] ⚠️ Supabase connection unhealthy. Retrying in 10s...
